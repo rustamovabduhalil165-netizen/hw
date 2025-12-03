@@ -1,0 +1,28 @@
+.box{
+background-color: cadetblue;
+border: 10px solid orange;
+height: 400px;
+width: 600px;
+margin-top: 20px;
+margin-bottom: 34px;
+margin-left: 25px;
+margin-right: 22px;
+padding: 10px;
+border-radius: 30px;
+}
+
+.ox{
+    background-color: plum;
+    height: 250px;
+    width: 400px;
+    margin-top: 22px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    margin-right: 12px;
+    padding-top: 10px;
+    padding-bottom: 35px;
+    padding-left: 20px;
+    padding-right: 14px;
+    border: 10px solid rosybrown;
+    border-radius: 20px;
+}
